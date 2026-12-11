@@ -1,0 +1,12 @@
+= Tigase PubSub 5.3.0 Release Notes
+:author: Wojciech Kapcia
+:date: 2022-02-08
+
+* Added option to enforce OMEMO restrictions #139
+* Add check for NPE in PepPlugin
+* Added support for fitering nodes returned with disco#items #141
+* Fixing issue with static compilation of PublishItem.groovy script #142
+* Replacing item publisher_id and node creator_id storing reference to tig_pubsub_jids with direct storage of jids #140
+* Added option to clear OMEMO devicelist on password change
+* Fixed issue with creation of nodes from REST API
+* Fix repository selection (use main domain and not component domain) when importing data…

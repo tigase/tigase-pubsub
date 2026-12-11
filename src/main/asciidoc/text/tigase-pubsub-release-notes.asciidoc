@@ -1,0 +1,12 @@
+= Tigase Pubsub Release Notes
+:author: Wojciech Kapcia
+
+Welcome to Tigase PubSub 5.3.0! This is a feature release for with a number of fixes and updates.
+
+include::release-notes/current.asciidoc[leveloffset=+1]
+
+== Previous Releases
+include::release-notes/5.2.asciidoc[leveloffset=+2]
+include::release-notes/5.1.asciidoc[leveloffset=+2]
+include::release-notes/5.0.asciidoc[leveloffset=+2]
+include::release-notes/4.x.asciidoc[leveloffset=+2]

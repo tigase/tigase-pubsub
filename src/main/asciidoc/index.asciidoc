@@ -1,0 +1,22 @@
+[[compPubSub]]
+= Tigase PubSub Component
+:version: v2.0 August 2017. Reformatted for v8.0.0.
+
+:author: Tigase Team <team@tigase.net>
+:toc:
+:numbered:
+:website: http://tigase.net
+
+Welcome to Tigase PubSub component guide
+
+include::text/Overview.asciidoc[leveloffset=+1]
+include::text/tigase-pubsub-release-notes.asciidoc[leveloffset=+2]
+include::text/Configuration.asciidoc[leveloffset=+2]
+include::text/Database.asciidoc[leveloffset=+2]
+include::text/Schema_Changes.asciidoc[leveloffset=+3]
+include::text/Features.asciidoc[leveloffset=+2]
+include::text/features/AdHocCommands.asciidoc[leveloffset=+3]
+include::text/features/PubSub_Node_Presence_Protocol.asciidoc[leveloffset=+3]
+include::text/features/OfflineMessagesSink.asciidoc[leveloffset=+3]
+include::text/features/REST_API.asciidoc[leveloffset=+3]
+include::text/Limitations.asciidoc[leveloffset=+1]

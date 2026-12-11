@@ -1,0 +1,10 @@
+= Tigase PubSub 5.1.0
+:author: Wojciech Kapcia
+
+* Added support for mam2#extended #mam-73
+* Fixed issues with retrieval of archived messages stored in DerbyDB #mam-73
+* Fix NPE in UnsubscribeNodeModule; #pubsub-130
+* Fixed issue with MAM returning incorrect entries for MAM capable PubSub nodes #pubsub-131
+* Fixed issue with SQL schema #pubsub-131
+* Improving processing of presence and sending last published item #pubsub-133
+* Temporarily disable transaction as they don't work with MS SQL JDBC driver; #serverdist-12, #server-1314

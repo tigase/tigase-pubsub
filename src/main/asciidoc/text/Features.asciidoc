@@ -1,0 +1,12 @@
+= Features
+:author: Andrzej Wójcik
+:version: v2.0 August 2017. Reformatted for v8.0.0.
+
+:toc:
+:numbered:
+:website: http://www.tigase.net
+
+include::features/AdHocCommands.asciidoc[]
+include::features/PubSub_Node_Presence_Protocol.asciidoc[]
+include::features/OfflineMessagesSink.asciidoc[]
+include::features/REST_API.asciidoc[]

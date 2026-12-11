@@ -1,0 +1,12 @@
+= Tigase PubSub 5.2.0
+:author: Wojciech Kapcia
+
+* Added support for `max` value for `pubsub#max_items` node config field #pubsub-134 (#19)
+* Added support for retrieving and updating existing MAM entries for PubSub node items #mix-34 (#18)
+* Fixed hit-miss statistics counter in LRUCache and added JavaDoc #pubsub-135
+* Improved CacheTest test cases
+* Improved exception handling in MySQL transactions #pubsub-136
+* Avoid updating repository for each JID and do it in bulk once the subscription/affiliation changes are computed for each jid.
+* Added permission check for retrieval PubSub node item ids using disco#items #137
+* Added support for XEP-0227: Portable Import/Export Format #138
+* Added support for setting MAM export batch size #138

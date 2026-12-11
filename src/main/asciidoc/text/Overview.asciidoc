@@ -1,0 +1,16 @@
+[[PubSubComp]]
+= PubSub Component
+:author: many authors
+:version: v2.0, September 2015. Reformatted for v8.0.0.
+
+:toc:
+:numbered:
+:website: http://www.tigase.org
+
+Tigase's Publish Subscribe component is an link:http://www.xmpp.org/extensions/xep-0060.html[XEP-0060] compliant plugin handling all publish and subscribe activity within Tigase server.
+This is enabled as default with the pubsub name, however you may include the following line if you wish to customize it's configuration.
+[source,dsl]
+-----
+pubsub () {}
+-----
+You may change the name so long as you specify the pubsub class within parenthesis.
